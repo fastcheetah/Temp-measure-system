@@ -1,6 +1,3 @@
-// Room Temperature Monitor using DHT22 sensor
-// Required library: DHT sensor library by Adafruit
-//Code to calculate temperature of a room
 
 #include <DHT.h>
 
@@ -93,10 +90,3 @@ void checkComfortLevel(float temp, float humidity) {
     Serial.println("MODERATE");
   }
 }
-//Items required
-// Hardware Required:
-
-// Arduino board (Uno, Nano, etc.)
-// DHT22 temperature/humidity sensor
-// Jumper wires
-// Breadboard (optional)
